@@ -8,8 +8,8 @@ c-Si pillar metasurfaces on sapphire at λ = 1064 nm
 ---
 
 ## 📄 Documents
-- **[Progress Report (PDF)](report.pdf)**
-- **[Presentation Slides (PDF)](slides.pdf)**
+- **[Progress Report (PDF)](Single-etch_report.pdf)**
+- **[Presentation Slides (PDF)](project_ppt.pdf)**
 
 ## Overview
 Metasurface beam shapers for high-power lasers fail first where the structure concentrates the
