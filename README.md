@@ -57,4 +57,4 @@ and manuscript preparation.
 Muhammad Zohaib Majeed · zohaib.majeed@live.com · [LinkedIn](https://linkedin.com/in/muhammad-zohaib-majeed)
 
 ---
-© 2026 Muhammad Zohaib Majeed. All rights reserved. Results are preliminary and have not yet been peer reviewed.
+© 2026 Muhammad Zohaib Majeed. All rights reserved.
