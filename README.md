@@ -1,6 +1,6 @@
 # Single-Etch Damage-Aware Dielectric Metasurfaces for High-Power Circular Flat-Top Beam Shaping
 
-**Ongoing research · 
+Ongoing research · 
 c-Si pillar metasurfaces on sapphire at λ = 1064 nm
 
 **Author:** Muhammad Zohaib Majeed.
